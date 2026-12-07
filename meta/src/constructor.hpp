@@ -9,13 +9,13 @@
 #include "solution.hpp"
 
 struct RunOptions {
-    double alpha = 0.0;                      // 0 = greedy, 1 = fully random
+    double alpha = 0.0;                     
     const std::vector<Step>* replay = nullptr;
-    size_t replayLength = 0;                 // how many recorded steps to repeat
-    int forbiddenType = -1;                  // banned for the first step after the replay
+    size_t replayLength = 0;                
+    int forbiddenType = -1;                 
 };
 
-// Wall building heuristic (George & Robinson, modified).
+// wall building heuristic 
 class Constructor {
 public:
     Constructor(const Instance& inst, std::mt19937& rng);

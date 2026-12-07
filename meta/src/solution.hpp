@@ -11,7 +11,7 @@ struct Placement {
     Vec3 size{};
 };
 
-// One constructive decision: which box type, in which orientation.
+// which box type in which orientation
 struct Step {
     int type = 0;
     int orientation = 0;

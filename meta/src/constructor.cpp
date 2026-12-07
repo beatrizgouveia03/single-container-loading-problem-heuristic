@@ -25,8 +25,7 @@ bool tryMerge(const Space& a, const Space& b, Space& out) {
     return false;
 }
 
-// Restricted candidate list: keep arrangements with utilization >= beta,
-// where beta = MVU + alpha * (mVU - MVU).
+//  keep arrangements with utilization >= beta,
 Arrangement selectFromRcl(const std::vector<Arrangement>& cands, double alpha, std::mt19937& rng) {
     double best = -std::numeric_limits<double>::infinity();
     double worst = std::numeric_limits<double>::infinity();
@@ -46,7 +45,7 @@ Arrangement selectFromRcl(const std::vector<Arrangement>& cands, double alpha, s
     return *rcl[pick(rng)];
 }
 
-}  // namespace
+}  
 
 Constructor::Constructor(const Instance& inst, std::mt19937& rng) : inst_(inst), rng_(rng) {}
 

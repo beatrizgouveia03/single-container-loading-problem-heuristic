@@ -27,7 +27,7 @@ bool sideIsCovered(const Instance& inst, const Solution& sol, const Placement& b
     return false;
 }
 
-}  // namespace
+}  
 
 double measurement2(const Instance& inst, const Solution& sol) {
     if (sol.placements.empty()) return 0.0;

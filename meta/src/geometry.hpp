@@ -2,7 +2,6 @@
 
 #include <array>
 
-// Axis 0 = depth (container length), axis 1 = width, axis 2 = height.
 using Vec3 = std::array<int, 3>;
 
 struct Space {

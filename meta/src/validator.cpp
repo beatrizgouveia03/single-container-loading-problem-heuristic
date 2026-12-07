@@ -8,7 +8,7 @@ int overlap(int aStart, int aSize, int bStart, int bSize) {
     return std::min(aStart + aSize, bStart + bSize) - std::max(aStart, bStart);
 }
 
-}  // namespace
+} 
 
 bool validate(const Instance& inst, const Solution& sol, std::string& error) {
     std::vector<int> used(inst.types.size(), 0);

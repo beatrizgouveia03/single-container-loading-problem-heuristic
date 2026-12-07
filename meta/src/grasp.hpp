@@ -9,9 +9,9 @@
 struct GraspParams {
     int iterations = 100;
     double alpha = 0.1;
-    int neighbours = 10;      // neighbours evaluated per local search round
+    int neighbours = 10;    
     unsigned seed = 1;
-    double timeLimit = 0.0;   // seconds, 0 = no limit
+    double timeLimit = 0.0;   
 };
 
 class Grasp {

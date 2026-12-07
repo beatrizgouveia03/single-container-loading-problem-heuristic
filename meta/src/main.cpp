@@ -124,7 +124,7 @@ void printSummary(const std::vector<Result>& results) {
               << "total time:          " << seconds << " s\n";
 }
 
-}  // namespace
+} 
 
 int main(int argc, char** argv) {
     if (argc < 3) {

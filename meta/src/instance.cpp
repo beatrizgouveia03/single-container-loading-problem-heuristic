@@ -36,7 +36,6 @@ int Instance::totalBoxes() const {
     return total;
 }
 
-// The header is "p seed" in thpack1-7 and just "p" in thpack8, so read it as a line.
 static void skipHeaderLine(std::istream& in) {
     std::string line;
     in >> std::ws;

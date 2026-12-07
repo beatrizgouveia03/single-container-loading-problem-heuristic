@@ -5,8 +5,7 @@
 Grasp::Grasp(const Instance& inst, const GraspParams& params)
     : inst_(inst), params_(params), rng_(params.seed), builder_(inst, rng_) {}
 
-// Cut the sequence at a random step, ban the type chosen there and
-// rebuild the rest greedily.
+// Cut the sequence at a random step
 Solution Grasp::neighbour(const Solution& current) {
     std::uniform_int_distribution<size_t> pick(0, current.steps.size() - 1);
     size_t cut = pick(rng_);

@@ -26,9 +26,9 @@ struct Instance {
     int totalBoxes() const;
 };
 
-// Reads a problem in the OR-Library "thpack" format (Bischoff & Ratcliff sets).
-// problemIndex is 1-based.
+// Reads a problem thpack format 
+
 Instance loadInstance(const std::string& path, int problemIndex);
 
-// Reads every problem in the file, in order.
+// Reads every problem in the file 
 std::vector<Instance> loadAllInstances(const std::string& path);
